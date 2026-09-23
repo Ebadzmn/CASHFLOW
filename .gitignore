@@ -7,8 +7,6 @@ node_modules/
 npm-debug.log*
 
 # Env files — NEVER commit real secrets
-.env
-.env.local
 .env.*.local
 .serverenv
 
@@ -24,9 +22,9 @@ Thumbs.db
 desktop.ini
 
 # IDE
-.vscode/settings.json
 .idea/
 
 # Flutter
 **/.dart_tool/
 **/flutter_export_environment.sh
+config.bat

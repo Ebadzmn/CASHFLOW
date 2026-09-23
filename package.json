@@ -7,18 +7,16 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "turbo run dev",
-    "build": "turbo run build",
-    "start": "turbo run start",
+    "dev": "node init && turbo run dev",
+    "build": "node init && turbo run build",
+    "start": "node init && turbo run start",
     "lint": "turbo run lint",
     "lint:fix": "turbo run lint:fix",
     "test": "turbo run test",
     "clean": "turbo run clean",
-
     "backend": "turbo run dev --filter=cashflow-backend",
     "admin": "turbo run dev --filter=cash-flowiq-app",
     "mobile": "turbo run dev --filter=cashflow-mobile",
-
     "install:all": "npm install && cd apps/mobile && flutter pub get"
   },
   "devDependencies": {
